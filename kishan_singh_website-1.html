@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111126" />
+  <title>Kishan Singh | Personal Website</title>
+  <style>
+    :root { --bg:#0b0b18; --panel:#17172b; --text:#f5f3ff; --muted:#b9b5d0; --a:#a78bfa; --b:#38bdf8; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; color:var(--text); background:radial-gradient(circle at 15% 10%,#292052 0,transparent 32%),radial-gradient(circle at 90% 30%,#12334a 0,transparent 28%),var(--bg); }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1050px,92%); margin:auto; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:24px 0; }
+    .logo { font-weight:800; letter-spacing:.4px; font-size:1.1rem; }
+    .logo span { color:var(--a); }
+    nav { display:flex; gap:22px; color:var(--muted); font-size:.95rem; }
+    nav a:hover { color:white; }
+    .hero { min-height:76vh; display:grid; align-items:center; padding:55px 0 80px; }
+    .tag { display:inline-block; border:1px solid #ffffff2b; background:#ffffff0d; padding:8px 14px; border-radius:99px; color:#d8ccff; font-size:.88rem; }
+    h1 { font-size:clamp(2.8rem,8vw,5.8rem); line-height:1.02; margin:22px 0 16px; letter-spacing:-3px; }
+    h1 span { background:linear-gradient(90deg,var(--a),var(--b)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .intro { color:var(--muted); max-width:620px; font-size:1.12rem; line-height:1.8; }
+    .buttons { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+    .btn { padding:12px 19px; border-radius:12px; font-weight:700; background:linear-gradient(100deg,#8b5cf6,#0ea5e9); color:white; box-shadow:0 10px 30px #6d4be533; }
+    .btn.secondary { background:#ffffff0c; border:1px solid #ffffff2b; box-shadow:none; }
+    section { padding:38px 0 65px; }
+    .section-title { font-size:2rem; margin:0 0 20px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .card { padding:24px; border-radius:20px; background:linear-gradient(145deg,#ffffff12,#ffffff06); border:1px solid #ffffff18; min-height:155px; }
+    .card .icon { font-size:1.6rem; }
+    .card h3 { margin:12px 0 7px; }
+    .card p { margin:0; color:var(--muted); line-height:1.65; }
+    .about { display:grid; grid-template-columns:1.2fr .8fr; gap:18px; }
+    .highlight { border-radius:20px; padding:26px; background:linear-gradient(135deg,#6d28d9aa,#0284c7aa); border:1px solid #ffffff25; }
+    .highlight p { line-height:1.8; margin-bottom:0; }
+    footer { padding:25px 0 35px; border-top:1px solid #ffffff18; color:var(--muted); text-align:center; }
+    @media(max-width:700px) { nav { gap:12px; font-size:.82rem; } .grid { grid-template-columns:1fr; } .about { grid-template-columns:1fr; } h1 { letter-spacing:-1.8px; } }
+    @media(max-width:420px) { header { align-items:flex-start; flex-direction:column; gap:14px; } nav { flex-wrap:wrap; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="logo" href="#home">KISHAN<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a><a href="#goals">Goals</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div>
+          <span class="tag">✨ Welcome to my personal website</span>
+          <h1>Hi, I'm<br><span>Kishan Singh.</span></h1>
+          <p class="intro">A Class 11 PCM student, curious learner, and future-focused dreamer. I'm learning new skills, exploring technology, and taking one step at a time toward my goals.</p>
+          <div class="buttons">
+            <a class="btn" href="#about">Discover More ↓</a>
+            <a class="btn secondary" href="#goals">My Goals</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2 class="section-title">A little about me</h2>
+        <div class="about">
+          <div class="card">
+            <div class="icon">👋</div>
+            <h3>I'm Kishan</h3>
+            <p>I'm currently studying in Class 11 with Physics, Chemistry, and Mathematics. I enjoy learning useful things and building my knowledge step by step.</p>
+          </div>
+          <div class="highlight">
+            <h3>My mindset</h3>
+            <p>“Small steps every day can lead to big achievements.” I believe consistency, curiosity, and practice can help me grow.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="goals">
+        <h2 class="section-title">What I'm working toward</h2>
+        <div class="grid">
+          <article class="card"><div class="icon">📚</div><h3>Learning</h3><p>Strengthening my studies and understanding new concepts.</p></article>
+          <article class="card"><div class="icon">💻</div><h3>Technology</h3><p>Learning web development and creating my first projects.</p></article>
+          <article class="card"><div class="icon">🚀</div><h3>Growing</h3><p>Building useful skills and working toward a bright future.</p></article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="highlight">
+          <h2 class="section-title">Thanks for visiting!</h2>
+          <p>This is my first personal website. I'm just getting started, and there's a lot more to learn and create.</p>
+        </div>
+      </section>
+    </main>
+    <footer>© <span id="year"></span> Kishan Singh · Made with curiosity and code.</footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
